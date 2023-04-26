@@ -35,7 +35,7 @@ Course 1– Foundations: Data, Data, Everywhere
 # What to expect
 Each week of the course includes a series of lessons with many types of learning opportunities. These include:
 
-- **Videos** for instructors to ****teach new concepts and demonstrate the use of tools
+- **Videos** for instructors to teach new concepts and demonstrate the use of tools
 - **Readings** to introduce new ideas and build on the concepts from the videos
 - **Discussion forums** to share, explore, and reinforce lesson topics for better understanding
 - **Discussion prompts** to promote thinking and engagement in the discussion forums
