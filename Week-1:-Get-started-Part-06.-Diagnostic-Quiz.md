@@ -138,3 +138,5 @@ Explain: When sharing data with others, you might use a data visualization inste
 Explain: When sharing data with others, you might use a data visualization instead of a table because visualizations are more aesthetically pleasing, save time when identifying trends, and are easier to understand.
 
 - [X] It’s aesthetically pleasing
+
+It is false statement
